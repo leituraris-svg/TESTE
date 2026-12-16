@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T05:21:14+00:00",
+  "atualizado_em": "2026-12-16T20:31:53+00:00",
   "acoes": {
     "MGLU3": {
       "preco": 8.81,
@@ -311,7 +311,7 @@
       "g": 0.0953,
       "roe": -0.2748,
       "liq_2m": 4800.76,
-      "nome": null
+      "nome": "MUNDIAL S.A. - PRODUTOS DE CONSUMO"
     },
     "BLUT3": {
       "preco": 5.14,
@@ -2375,7 +2375,7 @@
       "g": 0.1632,
       "roe": 0.1819,
       "liq_2m": 1297.54,
-      "nome": null
+      "nome": "BCO ESTADO DE SERGIPE S.A. - BANESE"
     },
     "BBDC4": {
       "preco": 13.49,
@@ -2807,7 +2807,7 @@
       "g": 0.32289999999999996,
       "roe": 0.1557,
       "liq_2m": 7423700.0,
-      "nome": null
+      "nome": "LOCALIZA RENT A CAR S.A."
     },
     "BBSE3": {
       "preco": 34.56,
@@ -3191,7 +3191,7 @@
       "g": -0.2378,
       "roe": 0.0739,
       "liq_2m": 47.56,
-      "nome": "BCO MERCANTIL DE INVESTIMENTOS S.A."
+      "nome": null
     },
     "GMAT3": {
       "preco": 4.06,
@@ -3647,7 +3647,7 @@
       "g": 0.0,
       "roe": 0.0548,
       "liq_2m": 278.29,
-      "nome": null
+      "nome": "ALFA HOLDINGS S.A."
     },
     "REDE3": {
       "preco": 5.02,
@@ -3755,7 +3755,7 @@
       "g": -0.0358,
       "roe": 0.1052,
       "liq_2m": 343.02,
-      "nome": null
+      "nome": "PANATLANTICA S.A."
     },
     "CXSE3": {
       "preco": 18.14,
@@ -3947,7 +3947,7 @@
       "g": 0.0964,
       "roe": 0.1257,
       "liq_2m": 655.66,
-      "nome": "MRS LOGISTICA S.A."
+      "nome": null
     },
     "BLAU3": {
       "preco": 11.1,
@@ -4163,7 +4163,7 @@
       "g": 0.0964,
       "roe": 0.1257,
       "liq_2m": 3438.22,
-      "nome": "MRS LOGISTICA S.A."
+      "nome": null
     },
     "BRST3": {
       "preco": 2.43,
@@ -4775,7 +4775,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 81444.0,
-      "nome": "FII ABC IMOB"
+      "nome": "GRAND PLAZA SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "ADSH11": {
       "preco": 10.87,
@@ -4786,7 +4786,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 4268250.0,
-      "nome": "FII ADSH"
+      "nome": "AD SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "AFHF11": {
       "preco": 9.96,
@@ -4797,7 +4797,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 81887.0,
-      "nome": "FII AFHF"
+      "nome": "AF INVEST REAL ESTATE MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "AFHI11": {
       "preco": 90.5,
@@ -4808,7 +4808,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2141490.0,
-      "nome": "FII AFHI CRI"
+      "nome": "AF INVEST CRI FUNDO DE INVESTIMENTO IMOBILIÁRIO RECEBÍVEIS IMOBILIÁRIOS RESPONSABILIDADE LIMITADA"
     },
     "AGRX11": {
       "preco": 7.32,
@@ -4830,7 +4830,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 3102520.0,
-      "nome": "FII AUTONOMY"
+      "nome": "ARCH EDIFÍCIOS CORPORATIVOS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "AJFI11": {
       "preco": 8.16,
@@ -4841,7 +4841,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 3072920.0,
-      "nome": "FII AJ MALLS"
+      "nome": "AJ MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ALMI11": {
       "preco": 600.0,
@@ -4852,7 +4852,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 42699.0,
-      "nome": "FII TORRE AL"
+      "nome": "FII TORRE ALMIRANTE"
     },
     "ALZC11": {
       "preco": 6.29,
@@ -4863,7 +4863,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 214413.0,
-      "nome": "FII ALIANZAC"
+      "nome": "ALIANZA CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ALZR11": {
       "preco": 9.42,
@@ -4874,7 +4874,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3635750.0,
-      "nome": "FII ALIANZA"
+      "nome": "ALIANZA TRUST RENDA IMOBILIÁRIA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ANCR11": {
       "preco": 199.44,
@@ -4896,7 +4896,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 14578.0,
-      "nome": "FII VINCI AP"
+      "nome": "VINCI RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "APXM11": {
       "preco": 48.0,
@@ -4918,7 +4918,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3719.0,
-      "nome": "FII AROA"
+      "nome": "AROEIRA 333 RENDA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ARRI11": {
       "preco": 2.76,
@@ -4929,7 +4929,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 254554.0,
-      "nome": "FII ATRIO"
+      "nome": "OPEN K ATIVOS E RECEBIVEIS IMOBILIARIOS - FUNDO DE INVESTIMENTO IMOBILIARIO"
     },
     "ARTE11": {
       "preco": 5.51,
@@ -4940,7 +4940,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 71274.0,
-      "nome": "FII ARTE"
+      "nome": "ÁRTEMIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ARXD11": {
       "preco": 7.1,
@@ -4951,7 +4951,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 51589.0,
-      "nome": "FII ARXD R"
+      "nome": "ARX DOVER RECEBÍVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "ASMT11": {
       "preco": 4.1,
@@ -4984,7 +4984,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 137981.0,
-      "nome": "FII AUMT"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO AURUM TERRA RESPONSABILIDADE LIMITADA"
     },
     "AURB11": {
       "preco": 87.68,
@@ -4995,7 +4995,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 59230.0,
-      "nome": "FII ALI URB"
+      "nome": null
     },
     "AVUR11": {
       "preco": 88.19,
@@ -5017,7 +5017,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 1140440.0,
-      "nome": "FII AZPL"
+      "nome": "AZ QUEST PANORAMA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "BBFO11": {
       "preco": 57.4,
@@ -5028,7 +5028,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 323426.0,
-      "nome": "FII BB FOF"
+      "nome": "BB FUNDO DE FUNDOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BBGO11": {
       "preco": 60.66,
@@ -5050,7 +5050,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 772223.0,
-      "nome": "FII BBIG"
+      "nome": "BB PREMIUM MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "BBRC11": {
       "preco": 95.15,
@@ -5061,7 +5061,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 91832.0,
-      "nome": "FII BB CORP"
+      "nome": "BB RENDA CORPORATIVA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BCIA11": {
       "preco": 78.72,
@@ -5072,7 +5072,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 507529.0,
-      "nome": "FII BCIA"
+      "nome": "BRADESCO CARTEIRA IMOBILIÁRIA ATIVA - FUNDO DE FUNDOS DE INVESTIMENTO IMOBILIÁRIO - FII"
     },
     "BCRI11": {
       "preco": 49.11,
@@ -5083,7 +5083,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 484773.0,
-      "nome": "FII BEES CRI"
+      "nome": "BANESTES RECEBÍVEIS  IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITAD"
     },
     "BFCC11": {
       "preco": 105.48,
@@ -5105,7 +5105,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 9271.0,
-      "nome": "FII BGRB"
+      "nome": "BGR B32 FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "BICE11": {
       "preco": 350.0,
@@ -5116,7 +5116,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 64.0,
-      "nome": null
+      "nome": "BRIO CRÉDITO ESTRUTURADO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "BIME11": {
       "preco": 4.2,
@@ -5127,7 +5127,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 13524.0,
-      "nome": "FII BRIO ME"
+      "nome": "BRIO MULTIESTRATÉGIA - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BINR11": {
       "preco": 919.99,
@@ -5149,7 +5149,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 266100.0,
-      "nome": "FII BLCA VBI"
+      "nome": "CATUAÍ VBI TRIPLE A FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "BLMG11": {
       "preco": 24.95,
@@ -5160,7 +5160,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 108386.0,
-      "nome": "FII BLUE LOG"
+      "nome": "BLUEMACAW FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BLMO11": {
       "preco": 95.0,
@@ -5171,7 +5171,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 204380.0,
-      "nome": "FII BLMO VBI"
+      "nome": "VBI OFFICE FUND II - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA"
     },
     "BLOG11": {
       "preco": 7.8,
@@ -5193,7 +5193,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 28885.0,
-      "nome": "FII BMBRC LC"
+      "nome": "BM BRASCAN LAJES CORPORATIVAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BNFS11": {
       "preco": 30.96,
@@ -5204,7 +5204,7 @@
       "g": null,
       "segmento": "Varejo",
       "liq_2m": 28105.0,
-      "nome": "FII BANRISUL"
+      "nome": "BANRISUL NOVAS FRONTEIRAS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA"
     },
     "BPML11": {
       "preco": 83.8,
@@ -5215,7 +5215,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 709827.0,
-      "nome": "FII BTG SHOP"
+      "nome": "BTG PACTUAL SHOPPINGS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BRCO11": {
       "preco": 103.6,
@@ -5226,7 +5226,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 7632550.0,
-      "nome": "FII BRESCO"
+      "nome": "BRESCO LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BRCR11": {
       "preco": 39.1,
@@ -5237,7 +5237,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2005310.0,
-      "nome": "FII BC FUND"
+      "nome": "BTG PACTUAL CORPORATE OFFICE FUND - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BRIP11": {
       "preco": 600.0,
@@ -5259,7 +5259,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 1392470.0,
-      "nome": "FII BROF"
+      "nome": "BRPR CORPORATE OFFICES FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BTAL11": {
       "preco": 77.0,
@@ -5281,7 +5281,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 2314250.0,
-      "nome": "FII FUNDO"
+      "nome": "BTG PACTUAL CRÉDITO IMOBILIÁRIO - FUNDO DE CRI - FI IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BTHF11": {
       "preco": 7.73,
@@ -5292,7 +5292,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 4473080.0,
-      "nome": "FII BTHF"
+      "nome": "BTG PACTUAL REAL ESTATE HEDGE FUND FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BTHI11": {
       "preco": 44.0,
@@ -5303,7 +5303,7 @@
       "g": null,
       "segmento": "Hotel",
       "liq_2m": 333056.0,
-      "nome": "BTG HOTEL FI"
+      "nome": "BTG HOTÉIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BTLG11": {
       "preco": 95.01,
@@ -5314,7 +5314,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 22787800.0,
-      "nome": "FII BTLG"
+      "nome": "BTG PACTUAL LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BTRA11": {
       "preco": 60.29,
@@ -5336,7 +5336,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 5396240.0,
-      "nome": "FII BTRU"
+      "nome": "BTG PACTUAL RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "BTSI11": {
       "preco": 109.16,
@@ -5369,7 +5369,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 139231.0,
-      "nome": "CARTESIA FII"
+      "nome": "CARTESIA RECEBÍVEIS IMOBILIÁRIOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "CARE11": {
       "preco": 5.88,
@@ -5380,7 +5380,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 5845.0,
-      "nome": "FII DEA CARE"
+      "nome": "BRAZILIAN GRAVEYARD AND DEATH CARE SERVICES FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESP LIMITADA"
     },
     "CBOP11": {
       "preco": 27.89,
@@ -5391,7 +5391,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 12817.0,
-      "nome": null
+      "nome": "CASTELLO BRANCO OFFICE PARK - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "CCME11": {
       "preco": 8.26,
@@ -5402,7 +5402,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 241683.0,
-      "nome": "FII CANUMA"
+      "nome": "CANUMA CAPITAL MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "CEOC11": {
       "preco": 40.41,
@@ -5413,7 +5413,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 28277.0,
-      "nome": "FII CEO CCP"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII CEO CYRELA COMMERCIAL PROPERTIES RESPONSABILIDADE LIMITADA"
     },
     "CJCT11": {
       "preco": 89.0,
@@ -5424,7 +5424,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 10467.0,
-      "nome": "FII CJCTOWER"
+      "nome": null
     },
     "CLIN11": {
       "preco": 79.88,
@@ -5435,7 +5435,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 883403.0,
-      "nome": "FII CLAVE IN"
+      "nome": "CLAVE ÍNDICES DE PREÇOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "CNES11": {
       "preco": 1.76,
@@ -5446,7 +5446,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 414957.0,
-      "nome": "FII CENESP"
+      "nome": "CENESP FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "CPLG11": {
       "preco": 10.79,
@@ -5457,7 +5457,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 2522910.0,
-      "nome": "FII CPLG"
+      "nome": "CAPITÂNIA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "CPOF11": {
       "preco": 120.0,
@@ -5468,7 +5468,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 21995500.0,
-      "nome": "FII CPOF"
+      "nome": "CAPITÂNIA OFFICE FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "CPSH11": {
       "preco": 9.0,
@@ -5479,7 +5479,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 2310340.0,
-      "nome": "FII CPSH"
+      "nome": "CAPITÂNIA SHOPPINGS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "CPTR11": {
       "preco": 6.2,
@@ -5501,7 +5501,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 7172720.0,
-      "nome": "FII CAPI SEC"
+      "nome": "CAPITÂNIA SECURITIES II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "CPUR11": {
       "preco": 10.22,
@@ -5512,7 +5512,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3910130.0,
-      "nome": "FII CPHBC UR"
+      "nome": "CAPITÂNIA HBC RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA"
     },
     "CRAA11": {
       "preco": 82.6,
@@ -5534,7 +5534,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 10359.0,
-      "nome": "FII CX RBRA2"
+      "nome": "CAIXA RIO BRAVO FUNDO DE FUNDOS DE INVESTIMENTO IMOBILIÁRIO II RESPONSABILIDADE LIMITADA"
     },
     "CTXT11": {
       "preco": 3.57,
@@ -5545,7 +5545,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 655.0,
-      "nome": "FII C TEXTIL"
+      "nome": "CENTRO TÊXTIL INTERNACIONAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "CVBI11": {
       "preco": 82.78,
@@ -5567,7 +5567,7 @@
       "g": null,
       "segmento": "Varejo",
       "liq_2m": 144596.0,
-      "nome": "FII CAIXA AG"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO CAIXA AGÊNCIAS - RESPONSABILIDADE LIMITADA"
     },
     "CXCE11": {
       "preco": 39.6,
@@ -5578,7 +5578,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 25935.0,
-      "nome": "FII CX CEDAE"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO CAIXA CEDAE RESPONSABILIDADE LIMITADA"
     },
     "CXCI11": {
       "preco": 60.72,
@@ -5589,7 +5589,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 98780.0,
-      "nome": "FII CAIXA CI"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO CAIXA CARTEIRA IMOBILIÁRIA RESPONSABILIDADE LIMITADA"
     },
     "CXCO11": {
       "preco": 71.05,
@@ -5600,7 +5600,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 212727.0,
-      "nome": "FII CEF CORP"
+      "nome": "CAIXA IMÓVEIS CORPORATIVOS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "CXRI11": {
       "preco": 54.06,
@@ -5611,7 +5611,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 35527.0,
-      "nome": "FII CX RBRAV"
+      "nome": "CAIXA RIO BRAVO FUNDO DE FUNDOS DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA"
     },
     "CXTL11": {
       "preco": 364.0,
@@ -5622,7 +5622,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 6752.0,
-      "nome": "FII CX TRX"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIARIO CAIXA SEQ LOGISTICA RENDA RESPONSABILIDADE LIMITADA"
     },
     "CYLD11": {
       "preco": 120.0,
@@ -5633,7 +5633,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 189.0,
-      "nome": "FII CYLD"
+      "nome": null
     },
     "DAMA11": {
       "preco": 4.07,
@@ -5644,7 +5644,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 12869.0,
-      "nome": "FII DAMA"
+      "nome": "DAMA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "DAMT11": {
       "preco": 11.01,
@@ -5655,7 +5655,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 308.0,
-      "nome": "FII DIAMANTE"
+      "nome": null
     },
     "DAYM11": {
       "preco": 3.8,
@@ -5666,7 +5666,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 5435.0,
-      "nome": "FII DAYC REM"
+      "nome": "DAYCOVAL REAL ESTATE MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "DCRA11": {
       "preco": 5.57,
@@ -5688,7 +5688,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 395365.0,
-      "nome": "FII DEVANT"
+      "nome": "DEVANT RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "DOVL11": {
       "preco": 586.51,
@@ -5710,7 +5710,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 569.0,
-      "nome": "FII DEVA PRO"
+      "nome": "DEVANT PROPERTIES FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "DVFF11": {
       "preco": 5.03,
@@ -5721,7 +5721,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 37772.0,
-      "nome": "FII DEVA FOF"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - DEVANT FUNDO DE FUNDOS IMOBILIÁRIOS DE RESPONSABILIDADE LIMITADA"
     },
     "DVLP11": {
       "preco": 140.86,
@@ -5754,7 +5754,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 7003.0,
-      "nome": "FII OURINVES"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO EDIFÍCIO OURINVEST - RESPONSABILIDADE LIMITADA"
     },
     "EDGA11": {
       "preco": 12.06,
@@ -5765,7 +5765,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 16869.0,
-      "nome": "FII GALERIA"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII EDIFÍCIO GALERIA RESPONSABILIADADE LIMITADA"
     },
     "EDGE11": {
       "preco": 700.03,
@@ -5809,7 +5809,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 280717.0,
-      "nome": "FII EMET"
+      "nome": "EMET MULTIESTRATÉGIA FUNDO DE INVESTIMENTO I MOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "EQIR11": {
       "preco": 7.75,
@@ -5820,7 +5820,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 48357.0,
-      "nome": "FII EQI RECE"
+      "nome": "EQI RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ERPA11": {
       "preco": 125.33,
@@ -5831,7 +5831,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 26647.0,
-      "nome": "FII EUROPA"
+      "nome": "EUROPA 105  FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "EURO11": {
       "preco": 305.0,
@@ -5853,7 +5853,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 498481.0,
-      "nome": "FII EXES"
+      "nome": "EXES FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "FAED11": {
       "preco": 137.78,
@@ -5864,7 +5864,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 886619.0,
-      "nome": "FII ANH EDUC"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII ANHANGUERA EDUCACIONAL RESPONSABILIDADE LIMITADA"
     },
     "FAMB11": {
       "preco": 700.0,
@@ -5875,7 +5875,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 10232.0,
-      "nome": "FII ALMIRANT"
+      "nome": null
     },
     "FATN11": {
       "preco": 75.7,
@@ -5886,7 +5886,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2047500.0,
-      "nome": "FII ATHENA I"
+      "nome": "BRC Renda Corporativa Fundo de Investimento Imobiliário - Responsabilidade Limitada"
     },
     "FCFL11": {
       "preco": 120.84,
@@ -5897,7 +5897,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 131903.0,
-      "nome": "FII CAMPUSFL"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII CAMPUS FARIA LIMA RESPONSABILIDADE LIMITADA"
     },
     "FGAA11": {
       "preco": 7.77,
@@ -5919,7 +5919,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 150674.0,
-      "nome": "FII GEN SHOP"
+      "nome": "GENERAL SHOPPING ATIVO E RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "FIIB11": {
       "preco": 414.5,
@@ -5941,7 +5941,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 430508.0,
-      "nome": "FII RB CAP I"
+      "nome": "RB ASSET RENDA I FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
     },
     "FISC11": {
       "preco": 67.54,
@@ -5952,7 +5952,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 3770.0,
-      "nome": "FII SC 401"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO SC 401 - RESPONSABILIDADE LIMITADA"
     },
     "FIXX11": {
       "preco": 105.1,
@@ -5963,7 +5963,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 192426.0,
-      "nome": "ETF FIXX"
+      "nome": null
     },
     "FLCR11": {
       "preco": 88.01,
@@ -5974,7 +5974,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 81964.0,
-      "nome": "FII FL RECEB"
+      "nome": "FARIA LIMA CAPITAL RECEBÍVEIS IMOBILIÁRIOS I - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LI"
     },
     "FLMA11": {
       "preco": 148.98,
@@ -5985,7 +5985,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 59537.0,
-      "nome": "FII S F LIMA"
+      "nome": "FII CONTINENTAL SQUARE FARIA LIMA - RESPONSABILIDADE LIMITADA"
     },
     "FLRP11": {
       "preco": 19.98,
@@ -5996,7 +5996,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 12500.0,
-      "nome": "FII FLORIPA"
+      "nome": "HEDGE FLORIPA SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "FMOF11": {
       "preco": 19.55,
@@ -6018,7 +6018,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 8719.0,
-      "nome": "FII A BRANCA"
+      "nome": "PROJETO ÁGUA BRANCA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "FPNG11": {
       "preco": 339.99,
@@ -6062,7 +6062,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 45500.0,
-      "nome": "FII V PARQUE"
+      "nome": "VIA PARQUE SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "FYTO11": {
       "preco": 7.17,
@@ -6073,7 +6073,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 120646.0,
-      "nome": "FII FYTO"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII FYTO RECEBÍVEIS IMOBILIÁRIOS RESPONSABILIDADE LIMITADA"
     },
     "FZDA11": {
       "preco": 109.11,
@@ -6106,7 +6106,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 246912.0,
-      "nome": "FII GUARD MU"
+      "nome": "GUARDIAN MULTIESTRATÉGIA IMOBILIÁRIA I FII DE RESPONSABILIDADE LIMITADA"
     },
     "GARE11": {
       "preco": 7.69,
@@ -6117,7 +6117,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 7164450.0,
-      "nome": "FII GUARDIAN"
+      "nome": "GUARDIAN REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "GCRA11": {
       "preco": 41.78,
@@ -6139,7 +6139,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 301541.0,
-      "nome": "FII GLPG CRI"
+      "nome": "GALAPAGOS RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "GFDL11": {
       "preco": 123.85,
@@ -6150,7 +6150,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 30673.0,
-      "nome": "FII GFDL"
+      "nome": "GALAPAGOS FEEDER DESENVOLVIMENTO LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITA"
     },
     "GGRC11": {
       "preco": 8.0,
@@ -6161,7 +6161,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 12900800.0,
-      "nome": "FII GGR ZAG"
+      "nome": "ZAGROS RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "GLCR11": {
       "preco": 93.58,
@@ -6172,7 +6172,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3180.0,
-      "nome": "FII GLCR"
+      "nome": null
     },
     "GLPF11": {
       "preco": 111.97,
@@ -6183,7 +6183,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 112471.0,
-      "nome": null
+      "nome": "GALAPAGOS FEEDER LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "GRUL11": {
       "preco": 7.35,
@@ -6194,7 +6194,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 264454.0,
-      "nome": "FII GRUL"
+      "nome": "ICATU VANGUARDA GRU  LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "GRWA11": {
       "preco": 7.65,
@@ -6216,7 +6216,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 13780800.0,
-      "nome": "FII GENERAL"
+      "nome": "GENERAL SHOPPING E OUTLETS DO BRASIL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "GTWR11": {
       "preco": 74.59,
@@ -6227,7 +6227,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 1347160.0,
-      "nome": "FII G TOWERS"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO GREEN TOWERS RESPONSABILIDADE LIMITADA"
     },
     "GZIT11": {
       "preco": 31.71,
@@ -6238,7 +6238,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 315777.0,
-      "nome": "FII GAZIT"
+      "nome": "GAZIT MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "HAAA11": {
       "preco": 53.0,
@@ -6260,7 +6260,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 889540.0,
-      "nome": "FII HABIT II"
+      "nome": "HABITAT RECEBÍVEIS PULVERIZADOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "HBCR11": {
       "preco": 145.44,
@@ -6282,7 +6282,7 @@
       "g": null,
       "segmento": "Hospital",
       "liq_2m": 31543.0,
-      "nome": "FII CRIANCA"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII HOSPITAL DA CRIANÇA RESPONSABILIDADE LIMITADA"
     },
     "HCTR11": {
       "preco": 9.13,
@@ -6293,7 +6293,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 505224.0,
-      "nome": "FII HECTARE"
+      "nome": "HECTARE CE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "HDEL11": {
       "preco": 3.3,
@@ -6315,7 +6315,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2713080.0,
-      "nome": "FII HTOPFOF3"
+      "nome": "HEDGE TOP FOFII 3 FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HGAG11": {
       "preco": 19.7,
@@ -6337,7 +6337,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 1550530.0,
-      "nome": "FII HGBL"
+      "nome": "HEDGE BRASIL LOGÍSTICO INDUSTRIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HGBS11": {
       "preco": 16.86,
@@ -6348,7 +6348,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 6476270.0,
-      "nome": "FII HEDGEBS"
+      "nome": "HEDGE BRASIL SHOPPING FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HGCR11": {
       "preco": 83.2,
@@ -6359,7 +6359,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 2984440.0,
-      "nome": "FII HGCR PAX"
+      "nome": "PÁTRIA RECEBÍVEIS IMOBILIÁRIOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "HGIC11": {
       "preco": 37.9,
@@ -6370,7 +6370,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 4806.0,
-      "nome": "FII HGI CRI"
+      "nome": "HGI CRÉDITOS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "HGLG11": {
       "preco": 142.7,
@@ -6381,7 +6381,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 15880600.0,
-      "nome": "FII HGLG PAX"
+      "nome": "PÁTRIA LOG - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "HGRE11": {
       "preco": 100.35,
@@ -6392,7 +6392,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 2619550.0,
-      "nome": "FII HGRE PAX"
+      "nome": "PATRIA ESCRITÓRIOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "HGRU11": {
       "preco": 112.65,
@@ -6403,7 +6403,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 6084640.0,
-      "nome": "FII HGRU PAX"
+      "nome": "PÁTRIA RENDA URBANA - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "HIRE11": {
       "preco": 100.36,
@@ -6436,7 +6436,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 31117.0,
-      "nome": "FII HEDGELOG"
+      "nome": "HEDGE LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HOFC11": {
       "preco": 27.85,
@@ -6447,7 +6447,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 618051.0,
-      "nome": "FII HOFFICEI"
+      "nome": "HEDGE OFFICE INCOME FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HOSI11": {
       "preco": 71.94,
@@ -6458,7 +6458,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 6574.0,
-      "nome": "FII HOUSI"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO HOUSI RESPONSABILIDADE LIMITADA"
     },
     "HPDP11": {
       "preco": 89.9,
@@ -6469,7 +6469,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 2593.0,
-      "nome": "FII HEDGEPDP"
+      "nome": null
     },
     "HRDF11": {
       "preco": 2.29,
@@ -6480,7 +6480,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2274.0,
-      "nome": "FII HREALTY"
+      "nome": "HEDGE REALTY DEVELOPMENT FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HREC11": {
       "preco": 8.21,
@@ -6491,7 +6491,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 1029970.0,
-      "nome": "FII HEDGEREC"
+      "nome": "HEDGE RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HSAF11": {
       "preco": 70.0,
@@ -6502,7 +6502,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 497820.0,
-      "nome": "FII HSI CRI"
+      "nome": "HSI ATIVOS FINANCEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESP LIMITADA"
     },
     "HSLG11": {
       "preco": 72.66,
@@ -6513,7 +6513,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 1738900.0,
-      "nome": "FII HSI LOG"
+      "nome": "HSI LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESP LIMITADA"
     },
     "HSML11": {
       "preco": 76.05,
@@ -6524,7 +6524,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 5695230.0,
-      "nome": "FII HSI MALL"
+      "nome": "HSI MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "HSRE11": {
       "preco": 86.45,
@@ -6546,7 +6546,7 @@
       "g": null,
       "segmento": "Hotel",
       "liq_2m": 308411.0,
-      "nome": "FII HOTEL MX"
+      "nome": "HOTEL MAXINVEST FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "HUCG11": {
       "preco": 76.34,
@@ -6568,7 +6568,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 7080.0,
-      "nome": "FII H UNIMED"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIARIO HOSPITAL UNIMED SUL CAPIXABA"
     },
     "IAAG11": {
       "preco": 6.12,
@@ -6601,7 +6601,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 317180.0,
-      "nome": "FII IBBP"
+      "nome": "INVISTA BRAZILIAN BUSINESS PARK FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "IBCR11": {
       "preco": 33.1,
@@ -6612,7 +6612,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 68694.0,
-      "nome": "FII BREI"
+      "nome": "CRI INTEGRAL BREI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ICDI11": {
       "preco": 98.84,
@@ -6623,7 +6623,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 227119.0,
-      "nome": "FII ICDI"
+      "nome": "ITAÚ CRÉDITO IMOBILIÁRIO CDI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ICNE11": {
       "preco": 497.35,
@@ -6645,7 +6645,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 778596.0,
-      "nome": "FII CI IPCA"
+      "nome": "ITAÚ CRÉDITO IMOBILIÁRIO IPCA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "INHF11": {
       "preco": 8.22,
@@ -6667,7 +6667,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 251872.0,
-      "nome": "FII INTER LG"
+      "nome": "INTER LOGÍSTICO FUNDO DE INVESTIMENTO IMOBILIÁRIO FII RESPONSABILIDADE LIMITADA"
     },
     "IRIM11": {
       "preco": 53.2,
@@ -6678,7 +6678,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3779290.0,
-      "nome": "FII IRIM"
+      "nome": "IRIDIUM FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ITIT11": {
       "preco": 56.5,
@@ -6689,7 +6689,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 137170.0,
-      "nome": "FII INTER IT"
+      "nome": "INTER TEVA ÍNDICE DE TIJOLO FUNDO DE INVESTIMENTO IMOBILIÁRIO FII RESPONSABILIDADE LIMITADA"
     },
     "ITRI11": {
       "preco": 64.74,
@@ -6700,7 +6700,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 1241610.0,
-      "nome": "FII ITRI"
+      "nome": "ITAÚ TOTAL RETURN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "IVBP11": {
       "preco": 9.42,
@@ -6733,7 +6733,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 196509.0,
-      "nome": "FII JHSF CJ"
+      "nome": "JHSF CAPITAL MALLS - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "JFLL11": {
       "preco": 42.0,
@@ -6744,7 +6744,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 30144.0,
-      "nome": "FII JFL LIV"
+      "nome": "JFL LIVING FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "JGPX11": {
       "preco": 54.19,
@@ -6777,7 +6777,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2059600.0,
-      "nome": "FII JS A FIN"
+      "nome": "JS ATIVOS FINANCEIROS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "JSCR11": {
       "preco": 7.56,
@@ -6788,7 +6788,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 435461.0,
-      "nome": "FII JSCR"
+      "nome": "JS RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "JSRE11": {
       "preco": 57.59,
@@ -6799,7 +6799,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 4858110.0,
-      "nome": "FII JS REAL"
+      "nome": "JS REAL ESTATE MULTIGESTÃO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "KCRE11": {
       "preco": 7.79,
@@ -6810,7 +6810,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 510501.0,
-      "nome": "FII KINEA CR"
+      "nome": "KINEA CREDITAS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "KDOL11": {
       "preco": 84.79,
@@ -6843,7 +6843,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 1278000.0,
-      "nome": "FII KINEAFOF"
+      "nome": "FUNDO DE FUNDOS DE INVESTIMENTO IMOBILIÁRIO KINEA FII RESPONSABILIDADE LIMITADA"
     },
     "KIVO11": {
       "preco": 50.68,
@@ -6854,7 +6854,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 370145.0,
-      "nome": "FII KIVO"
+      "nome": "KILIMA VOLKANO RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "KNCA11": {
       "preco": 82.25,
@@ -6876,7 +6876,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 29355000.0,
-      "nome": "FII KINEA RI"
+      "nome": "KINEA RENDIMENTOS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "KNHF11": {
       "preco": 83.05,
@@ -6887,7 +6887,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 5865380.0,
-      "nome": "FII KINEA HF"
+      "nome": "KINEA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "KNHY11": {
       "preco": 89.2,
@@ -6898,7 +6898,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 5278390.0,
-      "nome": "FII KINEA HY"
+      "nome": "KINEA HIGH YIELD CRI FUNDO DE INVESTIMENTO IMOBILIÁRIO  RESPONSABILIDADE LIMITADA"
     },
     "KNIP11": {
       "preco": 84.85,
@@ -6909,7 +6909,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 11513600.0,
-      "nome": "FII KINEA IP"
+      "nome": "KINEA ÍNDICES DE PREÇOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "KNRE11": {
       "preco": 0.2,
@@ -6920,7 +6920,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 1139.0,
-      "nome": "FII KII REAL"
+      "nome": "KINEA II REAL ESTATE EQUITY FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "KNRI11": {
       "preco": 146.06,
@@ -6931,7 +6931,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 7158020.0,
-      "nome": "FII KINEA"
+      "nome": "KINEA RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "KNSC11": {
       "preco": 7.85,
@@ -6942,7 +6942,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 7713090.0,
-      "nome": "FII KINEA SC"
+      "nome": "KINEA SECURITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "KNUQ11": {
       "preco": 92.79,
@@ -6953,7 +6953,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 6212700.0,
-      "nome": "FII KINEA UN"
+      "nome": "KINEA UNIQUE HY CDI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "KOPA11": {
       "preco": 181.38,
@@ -6975,7 +6975,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 1891150.0,
-      "nome": "FII KORE"
+      "nome": "KINEA OPORTUNIDADES REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "LAFI11": {
       "preco": 124.44,
@@ -6997,7 +6997,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 222789.0,
-      "nome": "FII LEGATUS"
+      "nome": "LEGATUS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "LIFE11": {
       "preco": 5.88,
@@ -7008,7 +7008,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 592381.0,
-      "nome": "FII LIFE"
+      "nome": "LIFE CAPITAL PARTNERS FUNDO DE INVESTIMENTOS IMOBILIÁRIOS"
     },
     "LMAI11": {
       "preco": 30.02,
@@ -7019,7 +7019,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2239.0,
-      "nome": "LABINAFII"
+      "nome": "LABINA MULTI ATIVOS IMOBILIÁRIOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "LPLP11": {
       "preco": 227.4,
@@ -7063,7 +7063,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 1188.0,
-      "nome": null
+      "nome": "LCP SPECIAL OPPORTUNITIES I FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "LSOP11": {
       "preco": 11.6,
@@ -7074,7 +7074,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 19526.0,
-      "nome": null
+      "nome": "LCP SPECIAL OPPORTUNITIES III FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "LVBI11": {
       "preco": 102.5,
@@ -7085,7 +7085,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 6106570.0,
-      "nome": "FII LVBI VBI"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VBI LOGÍSTICO - RESPONSABILIDADE LIMITADA"
     },
     "MALL11": {
       "preco": 100.03,
@@ -7107,7 +7107,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 1647580.0,
-      "nome": "FII MANATI"
+      "nome": "MANATÍ CAPITAL HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "MAXR11": {
       "preco": 56.2,
@@ -7118,7 +7118,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 20617.0,
-      "nome": "FII MAX RET"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII MAX RETAIL RESPONSABILIDADE LIMITADA"
     },
     "MCCI11": {
       "preco": 82.74,
@@ -7129,7 +7129,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 6499640.0,
-      "nome": "FII MAUA"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO MAUÁ CAPITAL RECEBÍVEIS IMOBILIÁRIOS - FII RESPONSABILIDADE LIMITA"
     },
     "MCLO11": {
       "preco": 10.0,
@@ -7140,7 +7140,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 4268240.0,
-      "nome": "FII MCLO"
+      "nome": "MAUÁ CAPITAL LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "MCRE11": {
       "preco": 6.54,
@@ -7151,7 +7151,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3910380.0,
-      "nome": "FII MAUA RE"
+      "nome": "MAUÁ CAPITAL REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "MFII11": {
       "preco": 25.99,
@@ -7162,7 +7162,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 268576.0,
-      "nome": "FII MERITO I"
+      "nome": "MERITO DESENVOLVIMENTO IMOBILIARIO FII"
     },
     "MGHT11": {
       "preco": 11.29,
@@ -7173,7 +7173,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 4937.0,
-      "nome": "FII MOGNO HT"
+      "nome": "TZDK FUNDO DE INVESTIMENTO IMOBILIÁRIORESPONSABILIDADE LIMITADA"
     },
     "MIDW11": {
       "preco": 11.0,
@@ -7184,7 +7184,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 6062020.0,
-      "nome": "FII MIDW"
+      "nome": "MIDWAY MALL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "MMPD11": {
       "preco": 64.1,
@@ -7195,7 +7195,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 7631.0,
-      "nome": "FII MAUA MPD"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO MAUÁ CAPITAL MPD DESENVOLVIMENTO RESIDENCIAL RESP LIMITADA"
     },
     "MXRF11": {
       "preco": 8.42,
@@ -7206,7 +7206,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 23642400.0,
-      "nome": "FII MAXI REN"
+      "nome": "MAXI RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
     },
     "NAVT11": {
       "preco": 70.0,
@@ -7250,7 +7250,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 43750.0,
-      "nome": "FII VINCI CI"
+      "nome": "VINCI CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA"
     },
     "NEWL11": {
       "preco": 101.29,
@@ -7261,7 +7261,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 274456.0,
-      "nome": "FII NEWPORT"
+      "nome": "NEWPORT LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "NEWU11": {
       "preco": 104.0,
@@ -7272,7 +7272,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 83093.0,
-      "nome": "FII NEWRU"
+      "nome": "NEWPORT RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "NEXG11": {
       "preco": 129.19,
@@ -7294,7 +7294,7 @@
       "g": null,
       "segmento": "Hospital",
       "liq_2m": 133459.0,
-      "nome": "FII LOURDES"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII HOSPITAL NOSSA SENHORA DE LOURDES RESPONSABILIDADE LIMITADA"
     },
     "NVHO11": {
       "preco": 11.75,
@@ -7305,7 +7305,7 @@
       "g": null,
       "segmento": "Hospital",
       "liq_2m": 3288.0,
-      "nome": "FII NOVOHORI"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO FII NOVO HORIZONTE - RESPONSABILIDADE LIMITADA"
     },
     "OBAL11": {
       "preco": 1847.22,
@@ -7327,7 +7327,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2180.0,
-      "nome": "FII OCTO"
+      "nome": null
     },
     "OIAG11": {
       "preco": 6.7,
@@ -7349,7 +7349,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 11862.0,
-      "nome": "FII ONDA ME"
+      "nome": "ONDA INVEST MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ONDV11": {
       "preco": 9.77,
@@ -7371,7 +7371,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 563815.0,
-      "nome": "FII OURI JPP"
+      "nome": "OURINVEST JPP FUNDO DE INVESTIMENTO IMOBILIÁRIO DE  RESPONSABILIDADE LIMITADA"
     },
     "OXRL11": {
       "preco": 131.78,
@@ -7393,7 +7393,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 9338.0,
-      "nome": null
+      "nome": "PATAGÔNIA CAPITAL MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "PATC11": {
       "preco": 32.07,
@@ -7404,7 +7404,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 607030.0,
-      "nome": "FII PATC VBI"
+      "nome": "PÁTRIA EDIFÍCIOS CORPORATIVOS - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "PCIP11": {
       "preco": 61.9,
@@ -7415,7 +7415,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 4728470.0,
-      "nome": "FII PCIP PAX"
+      "nome": "PATRIA CRÉDITO IMOBILIÁRIO ÍNDICE DE PREÇOS FII - RESPONSABILIDADE LIMITADA"
     },
     "PDBM11": {
       "preco": 115.0,
@@ -7426,7 +7426,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 38.0,
-      "nome": "FII PDBM"
+      "nome": "CLASSE A DE COTAS DO SINAL RJDI - BRASIL MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESP LIMITADA"
     },
     "PEMA11": {
       "preco": 23.36,
@@ -7448,7 +7448,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 156172.0,
-      "nome": "FII PLAG"
+      "nome": "PATRIA LOGÍSTICA AGRO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "PLCA11": {
       "preco": 61.0,
@@ -7470,7 +7470,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 271.0,
-      "nome": "FII POLO I"
+      "nome": "POLO FII - FII RECEBÍVEIS IMOBILIÁRIOS I - RESPONSABILIDADE LIMITADA"
     },
     "PLTB11": {
       "preco": 0.9,
@@ -7481,7 +7481,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 20.0,
-      "nome": "FII PLTB"
+      "nome": "PLT FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "PMFO11": {
       "preco": 78.42,
@@ -7503,7 +7503,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 312838.0,
-      "nome": "FII PMIS"
+      "nome": "PARAMIS HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA"
     },
     "PMLL11": {
       "preco": 94.43,
@@ -7514,7 +7514,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 5378080.0,
-      "nome": "FII PMLL PAX"
+      "nome": "Patria Malls Fundo de Investimento Imobiliário - Responsabilidade Limitada"
     },
     "PMRL11": {
       "preco": 113.81,
@@ -7525,7 +7525,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 10427.0,
-      "nome": "FII PMRL"
+      "nome": "PERMUTA RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "PNDL11": {
       "preco": 160.0,
@@ -7547,7 +7547,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 935746.0,
-      "nome": "FII PAN PROP"
+      "nome": "PANORAMA PROPERTIES FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "PORD11": {
       "preco": 7.3,
@@ -7558,7 +7558,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 799851.0,
-      "nome": "FII POLO CRI"
+      "nome": "POLO CRÉDITO IMOBILIÁRIO - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "PQAG11": {
       "preco": 53.5,
@@ -7569,7 +7569,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 2523.0,
-      "nome": "FII PARQ ANH"
+      "nome": "PARQUE ANHANGUERA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "PQDP11": {
       "preco": 2327.99,
@@ -7580,7 +7580,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 1341260.0,
-      "nome": "FII D PEDRO"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII PARQUE DOM PEDRO SHOPPING CENTER RESPONSABILIDADE LIMITADA"
     },
     "PRSV11": {
       "preco": 25.07,
@@ -7591,7 +7591,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 1107.0,
-      "nome": "FII P VARGAS"
+      "nome": "PRESIDENTE VARGAS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "PSEC11": {
       "preco": 42.05,
@@ -7602,7 +7602,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 2003640.0,
-      "nome": "FII PSEC PAX"
+      "nome": "PATRIA SECURITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA"
     },
     "PVBI11": {
       "preco": 57.9,
@@ -7613,7 +7613,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 6541650.0,
-      "nome": "FII PVBI VBI"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VBI PRIME PROPERTIES - RESPONSABILIDADE LIMITADA"
     },
     "QAGR11": {
       "preco": 41.0,
@@ -7646,7 +7646,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 62.0,
-      "nome": "FII RBRESID2"
+      "nome": "RB CAPITAL DESENV. RESIDENCIAL II FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA"
     },
     "RBFM11": {
       "preco": 8.37,
@@ -7657,7 +7657,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 285114.0,
-      "nome": "FII RIOB MT"
+      "nome": "RIO BRAVO MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "RBFY11": {
       "preco": 68.99,
@@ -7668,7 +7668,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 18194.0,
-      "nome": "FII RBFY"
+      "nome": "Rio Bravo For You Fundo de Investimento Imobiliário de Responsabilidade Limitada"
     },
     "RBHG11": {
       "preco": 54.0,
@@ -7679,7 +7679,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 336563.0,
-      "nome": "FII RBCRI IV"
+      "nome": "RIO BRAVO CRÉDITO IMOBILIÁRIO HIGH GRADE FUNDO DE INVESTIMENTO  IMOBILIÁRIO - FII RESP LIMITADA"
     },
     "RBHY11": {
       "preco": 49.0,
@@ -7690,7 +7690,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 171124.0,
-      "nome": "FII RB YIELD"
+      "nome": "RIO BRAVO CRÉDITO IMOBILIÁRIO HIGH YIELD FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESP LIMITADA"
     },
     "RBIC11": {
       "preco": 71.65,
@@ -7701,7 +7701,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 58645.0,
-      "nome": "FII RIOB REC"
+      "nome": "RIO BRAVO RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "RBIR11": {
       "preco": 61.12,
@@ -7712,7 +7712,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 37639.0,
-      "nome": "FII RBRES IV"
+      "nome": "RB CAPITAL DESENVOLVIMENTO RESIDENCIAL IV FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESP. LTDA."
     },
     "RBLG11": {
       "preco": 16.0,
@@ -7734,7 +7734,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 5993.0,
-      "nome": "FII MERC BR"
+      "nome": "RIO BRAVO OPORTUNIDADES IMOBILIÁRIAS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "RBRD11": {
       "preco": 36.55,
@@ -7745,7 +7745,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 60846.0,
-      "nome": "FII RB II"
+      "nome": "RB CAPITAL RENDA II FII DE RESP LIMITADA"
     },
     "RBRI11": {
       "preco": 138.0,
@@ -7756,7 +7756,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 286.0,
-      "nome": "FII RBR III"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RBR DESENVOLVIMENTO III RESPONSABILIDADE LIMITADA"
     },
     "RBRL11": {
       "preco": 66.64,
@@ -7767,7 +7767,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 2086420.0,
-      "nome": "FII RBRL PAX"
+      "nome": "PATRIA LOGÍSTICA II FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "RBRP11": {
       "preco": 46.5,
@@ -7778,7 +7778,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 903429.0,
-      "nome": "FII RBRP PAX"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO PATRIA PROPERTIES - FII RESPONSABILIDADE LIMITADA"
     },
     "RBRR11": {
       "preco": 63.0,
@@ -7800,7 +7800,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 31159.0,
-      "nome": "FII RIOB RR"
+      "nome": "RIO BRAVO RENDA RESIDENCIAL FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "RBRX11": {
       "preco": 5.94,
@@ -7811,7 +7811,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2549180.0,
-      "nome": "FII RBRX PAX"
+      "nome": "PATRIA PLUS MULTIESTRATÉGIA REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "RBRY11": {
       "preco": 69.33,
@@ -7822,7 +7822,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 4271960.0,
-      "nome": "FII RBRY PAX"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO PATRIA CRÉDITO IMOBILIÁRIO ESTRUTURADO RESPONSABILIDADE LIMITADA"
     },
     "RBTS11": {
       "preco": 178.03,
@@ -7844,7 +7844,7 @@
       "g": null,
       "segmento": "Varejo",
       "liq_2m": 2367440.0,
-      "nome": "FII RIOB VA"
+      "nome": "RIO BRAVO RENDA VAREJO FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "RCRB11": {
       "preco": 129.16,
@@ -7855,7 +7855,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 889104.0,
-      "nome": "FII RIOB RC"
+      "nome": "RIO BRAVO RENDA CORPORATIVA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "RCRI11": {
       "preco": 92.49,
@@ -7866,7 +7866,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 20260.0,
-      "nome": "FII RCRI"
+      "nome": "REAL INVESTOR RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "RECD11": {
       "preco": 6.09,
@@ -7877,7 +7877,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 1814.0,
-      "nome": "FII RECD"
+      "nome": "REC FUNDO DE CRI COTAS AMORTIZÁVEIS - FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "RECM11": {
       "preco": 5.51,
@@ -7888,7 +7888,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 159406.0,
-      "nome": "FII RECM"
+      "nome": "REC MULTIESTRATÉGIA - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "RECR11": {
       "preco": 62.61,
@@ -7899,7 +7899,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3452320.0,
-      "nome": "FII REC RECE"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII REC RECEBÍVEIS IMOBILIÁRIOS - RESPONSABILIDADE LIMITADA"
     },
     "RECT11": {
       "preco": 31.02,
@@ -7910,7 +7910,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 335054.0,
-      "nome": "FII REC REND"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII REC RENDA IMOBILIÁRIA - RESPONSABILIDADE LIMITADA"
     },
     "REIT11": {
       "preco": 48.46,
@@ -7932,7 +7932,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 48441.0,
-      "nome": "FII RENV"
+      "nome": "CPV ENERGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "RINV11": {
       "preco": 94.2,
@@ -7943,7 +7943,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 1055990.0,
-      "nome": "FII REAL INV"
+      "nome": "REAL INVESTOR FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "RMAI11": {
       "preco": 39.99,
@@ -7965,7 +7965,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3378.0,
-      "nome": "FII RMBS"
+      "nome": "REC MASTER FUNDO DE CRI COTAS AMORTIZÁVEIS FII - RESPONSABILIDADE LIMITADA"
     },
     "RNGO11": {
       "preco": 55.0,
@@ -7976,7 +7976,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 42609.0,
-      "nome": "FII RIONEGRO"
+      "nome": "RIO NEGRO FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "RPRI11": {
       "preco": 68.0,
@@ -8064,7 +8064,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 1553470.0,
-      "nome": "FII RIZA AKN"
+      "nome": "RIZA AKIN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "RZAT11": {
       "preco": 72.36,
@@ -8075,7 +8075,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 641678.0,
-      "nome": "FII ARCTIUM"
+      "nome": "RIZA ARCTIUM REAL ESTATE FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "RZEO11": {
       "preco": 135.0,
@@ -8097,7 +8097,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 1739610.0,
-      "nome": "FII RZLC"
+      "nome": "RIZA LECCI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "RZTR11": {
       "preco": 62.66,
@@ -8108,7 +8108,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 5198530.0,
-      "nome": "FII RIZA TX"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO RIZA TERRAX RESPONSABILIDADE LIMITADA"
     },
     "RZZI11": {
       "preco": 1300.0,
@@ -8130,7 +8130,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 36162.0,
-      "nome": "FII RZZR"
+      "nome": "RAIZZ RENDA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "SAPI11": {
       "preco": 7.38,
@@ -8141,7 +8141,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 343143.0,
-      "nome": "FII SAPI"
+      "nome": "SANTANDER PAPÉIS IMOBILIÁRIOS FUNDO DE  INVESTIMENTO IMOBILIÁRIO - RESP LIMITADA"
     },
     "SCPF11": {
       "preco": 2.54,
@@ -8152,7 +8152,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 918.0,
-      "nome": "FII SCP"
+      "nome": "SCP FII - RESPONSABILIDADE LIMITADA"
     },
     "SEED11": {
       "preco": 100.53,
@@ -8174,7 +8174,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 121837.0,
-      "nome": "FII SEQUOIA"
+      "nome": "SEQUÓIA III RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "SHPH11": {
       "preco": 950.0,
@@ -8185,7 +8185,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 111779.0,
-      "nome": "FII HIGIENOP"
+      "nome": "SHOPPING PÁTIO HIGIENÓPOLIS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "SHPP11": {
       "preco": 10.88,
@@ -8196,7 +8196,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 23571.0,
-      "nome": "FII SHPP"
+      "nome": "SHOPPING PÁTIO PAULISTA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE  LIMITADA"
     },
     "SJAU11": {
       "preco": 0.76,
@@ -8207,7 +8207,7 @@
       "g": null,
       "segmento": "Hospital",
       "liq_2m": 859.0,
-      "nome": "FII SJ AU"
+      "nome": "SJ AU LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "SMRE11": {
       "preco": 57.21,
@@ -8218,7 +8218,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 356935.0,
-      "nome": "FII SMRE"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO SMART REAL ESTATE - FII RESPONSABILIDADE LIMITADA"
     },
     "SNAG11": {
       "preco": 9.4,
@@ -8240,7 +8240,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 414105.0,
-      "nome": "FII SUNO CRI"
+      "nome": "SUNO RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "SNEL11": {
       "preco": 6.53,
@@ -8251,7 +8251,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 20399200.0,
-      "nome": "FII SUNO EL"
+      "nome": "SUNO ENERGIAS LIMPAS FUNDO DE INVESTIMENTO IMOBILIÁRIO IS RESPONSABILIDADE LIMITADA"
     },
     "SNFZ11": {
       "preco": 9.04,
@@ -8273,7 +8273,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 1705130.0,
-      "nome": "FII SNME"
+      "nome": "SUNO MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "SPG211": {
       "preco": 12.12,
@@ -8295,7 +8295,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 68976.0,
-      "nome": "FII SPTW PAX"
+      "nome": "SP DOWNTOWN FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII"
     },
     "SPXS11": {
       "preco": 7.15,
@@ -8306,7 +8306,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 396348.0,
-      "nome": "FII SPX SYN"
+      "nome": "SPX REAL ESTATE MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "STRY11": {
       "preco": 95.9,
@@ -8328,7 +8328,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3099.0,
-      "nome": "FII TELM"
+      "nome": "TELLUS MULTIESTRATÉGIA - FII FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "TEPP11": {
       "preco": 6.5,
@@ -8339,7 +8339,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 1717080.0,
-      "nome": "FII TEL PROP"
+      "nome": "TELLUS PROPERTIES - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "TGAR11": {
       "preco": 29.21,
@@ -8350,7 +8350,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3230660.0,
-      "nome": "FII TG ATIVO"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO TG ATIVO REAL - RESPONSABILIDADE LIMITADA"
     },
     "TJKB11": {
       "preco": 250.07,
@@ -8361,7 +8361,7 @@
       "g": null,
       "segmento": "Hospital",
       "liq_2m": 963906.0,
-      "nome": "FII TJK REND"
+      "nome": "TJK RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "TMPS11": {
       "preco": 60.33,
@@ -8372,7 +8372,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 460481.0,
-      "nome": "FII ITAU TEM"
+      "nome": "ITAÚ TEMPUS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "TOPP11": {
       "preco": 59.7,
@@ -8383,7 +8383,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 521194.0,
-      "nome": "FII TOPP PAX"
+      "nome": "PATRIA TOP OFFICES FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "TORD11": {
       "preco": 0.91,
@@ -8394,7 +8394,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 3659.0,
-      "nome": "FII TORDE EI"
+      "nome": "TORDESILHAS EI FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "TRBL11": {
       "preco": 43.31,
@@ -8405,7 +8405,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 643906.0,
-      "nome": "FII SDI LOG"
+      "nome": "TELLUS RIO BRAVO RENDA LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "TRNT11": {
       "preco": 115.0,
@@ -8416,7 +8416,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 30531.0,
-      "nome": "FII TORRE NO"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII TORRE NORTE"
     },
     "TRXB11": {
       "preco": 194.21,
@@ -8427,7 +8427,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 22300500.0,
-      "nome": "FII TRX R II"
+      "nome": "TRX REAL ESTATE II FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "TRXF11": {
       "preco": 49.35,
@@ -8438,7 +8438,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 47905900.0,
-      "nome": "FII TRX REAL"
+      "nome": "TRX REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "TRXY11": {
       "preco": 6.27,
@@ -8449,7 +8449,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 211477.0,
-      "nome": "FII TRXY"
+      "nome": "TRX HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "TSER11": {
       "preco": 108.0,
@@ -8482,7 +8482,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 1396300.0,
-      "nome": "FII TIVIO RI"
+      "nome": "TIVIO RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "URHF11": {
       "preco": 52.5,
@@ -8493,7 +8493,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 16378.0,
-      "nome": "FII URHF"
+      "nome": "URCA HEDGE FUND ESTRATÉGIA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "URPR11": {
       "preco": 14.44,
@@ -8504,7 +8504,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 430239.0,
-      "nome": "FII URCA REN"
+      "nome": "URCA PRIME RENDA FUNDO DE INVESTIMENTO IMOBILIARIO - FII"
     },
     "VCJR11": {
       "preco": 63.0,
@@ -8537,7 +8537,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 415160.0,
-      "nome": "FII VINCI CR"
+      "nome": "VINCI CREDIT SECURITIES FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "VCRR11": {
       "preco": 50.11,
@@ -8548,7 +8548,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 97197.0,
-      "nome": "FII VECT REN"
+      "nome": "STAY FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA"
     },
     "VGHF11": {
       "preco": 3.8,
@@ -8559,7 +8559,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 2489170.0,
-      "nome": "FII VALOR HE"
+      "nome": "VALORA HEDGE FUND FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "VGIA11": {
       "preco": 7.9,
@@ -8592,7 +8592,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 2211590.0,
-      "nome": "FII VALORAIP"
+      "nome": "VALORA CRI ÍNDICE DE PREÇO FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA"
     },
     "VGIR11": {
       "preco": 7.55,
@@ -8603,7 +8603,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 5942580.0,
-      "nome": "FII VALREIII"
+      "nome": "VALORA CRI CDI FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA"
     },
     "VGRH11": {
       "preco": 100.0,
@@ -8614,7 +8614,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 8558.0,
-      "nome": "FII VGRH"
+      "nome": "HEDGE VGR CRÉDITO FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "VGRI11": {
       "preco": 4.58,
@@ -8625,7 +8625,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 210941.0,
-      "nome": "FII VGRI"
+      "nome": "VALORA RENDA IMOBILIÁRIA FUNDO DE  INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "VHFA11": {
       "preco": 9.69,
@@ -8647,7 +8647,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 3152160.0,
-      "nome": "FII VINCI LG"
+      "nome": "VINCI LOGÍSTICA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "VIML11": {
       "preco": 51.88,
@@ -8658,7 +8658,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 58225.0,
-      "nome": "FII VIML VIN"
+      "nome": "VINCI MALLS II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "VINO11": {
       "preco": 3.86,
@@ -8669,7 +8669,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 312533.0,
-      "nome": "FII VINCI OF"
+      "nome": "VINCI OFFICES FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "VISC11": {
       "preco": 97.14,
@@ -8680,7 +8680,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 7687610.0,
-      "nome": "FII VINCI SC"
+      "nome": "VINCI SHOPPING CENTERS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "VIUR11": {
       "preco": 2.35,
@@ -8691,7 +8691,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 104409.0,
-      "nome": "FII VINCI IU"
+      "nome": "VINCI IMÓVEIS URBANOS FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE  LIMITADA"
     },
     "VOTS11": {
       "preco": 92.0,
@@ -8702,7 +8702,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 5047.0,
-      "nome": "FII V MASTER"
+      "nome": null
     },
     "VRTA11": {
       "preco": 61.53,
@@ -8713,7 +8713,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 1871700.0,
-      "nome": "FII FATOR VE"
+      "nome": "FATOR VERITA FUNDO DE INVESTIMENTO IMOBILIARIO"
     },
     "VRTM11": {
       "preco": 4.74,
@@ -8724,7 +8724,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 762265.0,
-      "nome": "FII VRTM"
+      "nome": "FATOR VERITÀ MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "VSHO11": {
       "preco": 72.45,
@@ -8735,7 +8735,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 61157.0,
-      "nome": "FII VOT SHOP"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO VOTORANTIM SHOPPING"
     },
     "VSLH11": {
       "preco": 1.23,
@@ -8746,7 +8746,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 61422.0,
-      "nome": "FII VERS CRI"
+      "nome": "VERSALHES RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "VTOT11": {
       "preco": 53.71,
@@ -8757,7 +8757,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 43603.0,
-      "nome": "FII VINCI TR"
+      "nome": "VINCI IMOBILIÁRIO TOTAL RETURN FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "VVCR11": {
       "preco": 7.59,
@@ -8768,7 +8768,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 82323.0,
-      "nome": "FII V2 RECE"
+      "nome": "V2 RECEBÍVEIS IMOBILIÁRIOS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "VVDI11": {
       "preco": 10.0,
@@ -8779,7 +8779,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 77678.0,
-      "nome": "FII VVDI"
+      "nome": "V2 RECEBÍVEIS CDI FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "VVMR11": {
       "preco": 75.7,
@@ -8790,7 +8790,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 78740.0,
-      "nome": "FII MULT REN"
+      "nome": "V2 MULTI RENDA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "VVRI11": {
       "preco": 7.07,
@@ -8801,7 +8801,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 136907.0,
-      "nome": "FII V2 RENDA"
+      "nome": "V2 RENDA IMOBILIÁRIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "VXXV11": {
       "preco": 825.0,
@@ -8812,7 +8812,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 15550800.0,
-      "nome": "FII VX XVI"
+      "nome": "GENESIS MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII -  RESPONSABILIDADE LIMITADA"
     },
     "WHGR11": {
       "preco": 7.44,
@@ -8823,7 +8823,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 333681.0,
-      "nome": "FII WHG REAL"
+      "nome": "WHG REAL ESTATE FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII RESPONSABILIDADE LIMITADA"
     },
     "WPLZ11": {
       "preco": 44.5,
@@ -8834,7 +8834,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 7457.0,
-      "nome": "FII W PLAZA"
+      "nome": "SHOPPING WEST PLAZA FUNDO DE INVESTIMENTO IMOBILIARIO DE RESPONSABILIDADE LIMITADA"
     },
     "WTSP11": {
       "preco": 60.0,
@@ -8845,7 +8845,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 370882.0,
-      "nome": "FII WTC SP"
+      "nome": "FUNDO DE INVESTIMENTO IMOBILIÁRIO OURINVEST RE I - RESPONSABILIDADE LIMITADA"
     },
     "XLPR11": {
       "preco": 64.41,
@@ -8856,7 +8856,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 12504.0,
-      "nome": null
+      "nome": "XLPR FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII - RESPONSABILIDADE LIMITADA"
     },
     "XPCA11": {
       "preco": 6.32,
@@ -8878,7 +8878,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 1853630.0,
-      "nome": "FII XP CRED"
+      "nome": "XP CRÉDITO IMOBILIÁRIO - FUNDO DE INVESTIMENTO IMOBILIÁRIO"
     },
     "XPCM11": {
       "preco": 6.7,
@@ -8889,7 +8889,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 11855.0,
-      "nome": "FII XP MACAE"
+      "nome": "XP CORPORATE MACAÉ FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA"
     },
     "XPLG11": {
       "preco": 86.3,
@@ -8900,7 +8900,7 @@
       "g": null,
       "segmento": "Logística",
       "liq_2m": 7078120.0,
-      "nome": "FII XP LOG"
+      "nome": "XP LOG FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA - FII"
     },
     "XPML11": {
       "preco": 85.58,
@@ -8911,7 +8911,7 @@
       "g": null,
       "segmento": "Shoppings",
       "liq_2m": 25847900.0,
-      "nome": "FII XP MALLS"
+      "nome": "XP MALLS FUNDO DE INVESTIMENTO IMOBILIÁRIO FII"
     },
     "XPSF11": {
       "preco": 5.58,
@@ -8922,7 +8922,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 576327.0,
-      "nome": "FII XP SELEC"
+      "nome": "XP SELECTION FUNDO DE FUNDOS DE INVESTIMENTO IMOBILIÁRIO - FII"
     },
     "ZAGH11": {
       "preco": 5.79,
@@ -8933,7 +8933,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 308042.0,
-      "nome": "FII ZAGH"
+      "nome": "ZAGROS MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA"
     },
     "ZAVC11": {
       "preco": 8.59,
@@ -8944,7 +8944,7 @@
       "g": null,
       "segmento": "Outros",
       "liq_2m": 6317.0,
-      "nome": "FII ZAVIT C"
+      "nome": "ZAVIT CRÉDITO IMOBILIÁRIO FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     },
     "ZAVI11": {
       "preco": 8.72,
@@ -8955,7 +8955,7 @@
       "g": null,
       "segmento": "Multicategoria",
       "liq_2m": 32573.0,
-      "nome": "FII ZAVIT R"
+      "nome": "ZAVIT REAL ESTATE FUND - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA"
     }
   }
 }
