@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T19:12:07+00:00",
+  "atualizado_em": "2027-01-01T19:11:38+00:00",
   "acoes": {
     "MGLU3": {
       "preco": 8.29,
@@ -2555,7 +2555,7 @@
       "g": 0.09480000000000001,
       "roe": 0.1744,
       "liq_2m": 279.92,
-      "nome": "BAUMER S.A."
+      "nome": null
     },
     "BBAS3": {
       "preco": 14.82,
@@ -2785,18 +2785,6 @@
       "liq_2m": 2682940.0,
       "nome": "BCO SANTANDER (BRASIL) S.A."
     },
-    "SANB11": {
-      "preco": 27.4,
-      "pl": 7.34,
-      "pvp": 1.03,
-      "dy": 0.0793,
-      "lpa": 3.7329700272479562,
-      "vpa": 26.601941747572813,
-      "g": 0.1,
-      "roe": 0.1407,
-      "liq_2m": 91300800.0,
-      "nome": "BCO SANTANDER (BRASIL) S.A."
-    },
     "SANB3": {
       "preco": 13.7,
       "pl": 7.34,
@@ -2807,6 +2795,18 @@
       "g": 0.1,
       "roe": 0.1407,
       "liq_2m": 2084590.0,
+      "nome": "BCO SANTANDER (BRASIL) S.A."
+    },
+    "SANB11": {
+      "preco": 27.4,
+      "pl": 7.34,
+      "pvp": 1.03,
+      "dy": 0.0793,
+      "lpa": 3.7329700272479562,
+      "vpa": 26.601941747572813,
+      "g": 0.1,
+      "roe": 0.1407,
+      "liq_2m": 91300800.0,
       "nome": "BCO SANTANDER (BRASIL) S.A."
     },
     "RENT3": {
@@ -2917,18 +2917,6 @@
       "liq_2m": 2279550.0,
       "nome": "ITAUSA S.A."
     },
-    "BEES4": {
-      "preco": 9.52,
-      "pl": 7.89,
-      "pvp": 1.29,
-      "dy": 0.0675,
-      "lpa": 1.2065906210392903,
-      "vpa": 7.37984496124031,
-      "g": 0.0694,
-      "roe": 0.16399999999999998,
-      "liq_2m": 27036.1,
-      "nome": "BANESTES S.A. - BCO EST ESPIRITO SANTO"
-    },
     "BEES3": {
       "preco": 9.52,
       "pl": 7.89,
@@ -2939,6 +2927,18 @@
       "g": 0.0694,
       "roe": 0.16399999999999998,
       "liq_2m": 88802.8,
+      "nome": "BANESTES S.A. - BCO EST ESPIRITO SANTO"
+    },
+    "BEES4": {
+      "preco": 9.52,
+      "pl": 7.89,
+      "pvp": 1.29,
+      "dy": 0.0675,
+      "lpa": 1.2065906210392903,
+      "vpa": 7.37984496124031,
+      "g": 0.0694,
+      "roe": 0.16399999999999998,
+      "liq_2m": 27036.1,
       "nome": "BANESTES S.A. - BCO EST ESPIRITO SANTO"
     },
     "HBRE3": {
@@ -4597,18 +4597,6 @@
       "liq_2m": 102094000.0,
       "nome": "KLABIN S.A."
     },
-    "KLBN4": {
-      "preco": 2.83,
-      "pl": 37.06,
-      "pvp": 1.79,
-      "dy": 0.0,
-      "lpa": 0.07636265515380464,
-      "vpa": 1.5810055865921788,
-      "g": 0.024300000000000002,
-      "roe": 0.0482,
-      "liq_2m": 22206200.0,
-      "nome": "KLABIN S.A."
-    },
     "KLBN3": {
       "preco": 2.83,
       "pl": 37.06,
@@ -4619,6 +4607,18 @@
       "g": 0.024300000000000002,
       "roe": 0.0482,
       "liq_2m": 3899760.0,
+      "nome": "KLABIN S.A."
+    },
+    "KLBN4": {
+      "preco": 2.83,
+      "pl": 37.06,
+      "pvp": 1.79,
+      "dy": 0.0,
+      "lpa": 0.07636265515380464,
+      "vpa": 1.5810055865921788,
+      "g": 0.024300000000000002,
+      "roe": 0.0482,
+      "liq_2m": 22206200.0,
       "nome": "KLABIN S.A."
     },
     "MYPK3": {
@@ -5124,7 +5124,7 @@
       "g": null,
       "segmento": "Escritórios",
       "liq_2m": 285153.0,
-      "nome": null
+      "nome": "FII BLCA VBI"
     },
     "BLMG11": {
       "preco": 24.4,
@@ -7071,7 +7071,7 @@
       "g": null,
       "segmento": "Residencial",
       "liq_2m": 48652.0,
-      "nome": "FII LSOP"
+      "nome": null
     },
     "LVBI11": {
       "preco": 102.5,
